@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Add Book</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(to right, #1d4350, #a43931);
+}
+
+.container{
+    width:450px;
+    background:white;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0px 10px 30px rgba(0,0,0,0.3);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1d4350;
+    font-size:32px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    margin-bottom:8px;
+    font-weight:bold;
+    color:#333;
+}
+
+input{
+    padding:12px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    margin-bottom:20px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+input:focus{
+    border-color:#1d4350;
+    outline:none;
+    box-shadow:0px 0px 8px rgba(29,67,80,0.4);
+}
+
+.buttons{
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+}
+
+button{
+    flex:1;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.submit{
+    background:#1d4350;
+    color:white;
+}
+
+.submit:hover{
+    background:#16333c;
+    transform:scale(1.03);
+}
+
+.reset{
+    background:#a43931;
+    color:white;
+}
+
+.reset:hover{
+    background:#842b25;
+    transform:scale(1.03);
+}
+
+.back{
+    margin-top:20px;
+    text-align:center;
+}
+
+.back a{
+    text-decoration:none;
+    color:#1d4350;
+    font-weight:bold;
+}
+
+.back a:hover{
+    text-decoration:underline;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>📚 Add New Book</h2>
+
+    <form action="add" method="post">
+
+        <label for="bid">Book ID</label>
+        <input type="number" name="id" id="bid" required>
+
+        <label for="bname">Book Name</label>
+        <input type="text" name="name" id="bname" required>
+
+        <label for="bprice">Book Price</label>
+        <input type="number" name="price" id="bprice" required>
+
+        <label for="bauthor">Book Author</label>
+        <input type="text" name="author" id="bauthor" required>
+
+        <div class="buttons">
+            <button type="submit" class="submit">
+                ➕ Add Book
+            </button>
+
+            <button type="reset" class="reset">
+                🔄 Reset
+            </button>
+        </div>
+
+    </form>
+
+    <div class="back">
+        <a href="index.html">⬅ Back to Home</a>
+    </div>
+
+</div>
+
+</body>
+</html>
