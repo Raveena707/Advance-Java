@@ -12,7 +12,7 @@ public class Connect {
 			Class.forName("com.mysql.cj.jdbc.Driver");
 			
 			// Btana hai us jagah jakr kaam kro
-			Connection con=DriverManager.getConnection("jdbc:mysql://localhost:3306/advJava3_30","root","12345");
+			Connection con=DriverManager.getConnection("jdbc:mysql://localhost:3306/advJava3_30","root",System.getenv("DB_PASSWORD"));
 			if(con!=null) {
 				System.out.println("Connection is created");
 			}
