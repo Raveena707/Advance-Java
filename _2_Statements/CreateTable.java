@@ -36,7 +36,7 @@ public class CreateTable {
 			 * pre define ->
 			 * int a=10,b=20, c=40
 			 * 
-			 * insert into stud values ("aman",12,"Delhi");
+			 * insert into stud values ("raveena",12,"Delhi");
 			 * 
 			 * 2. Prepared statement ->
 			 * i.Dynamic queries
