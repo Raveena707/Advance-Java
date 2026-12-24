@@ -13,7 +13,7 @@ public class InsertTable {
 		public static final String Driver="com.mysql.cj.jdbc.Driver";
 		public static final String url="jdbc:mysql://localhost:3306/advJava3_30";
 		public static final String username="root";
-	    public static final String password="12345";
+	    public static final String password=System.getenv("DB_PASSWORD");
 	    
 	    public static final String GetAllData="select*from ducat";
 	    public static final String GetDataById="select*from ducat where id=?";
